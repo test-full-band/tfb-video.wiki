@@ -1,3 +1,16 @@
+## Third party 4K tests and demo videos
+
+Single-color 4К still images:
+
+- [10 bit gray gradients Серые градиенты в 10 битах](http://www.avsforum.com/forum/139-display-calibration/2269338-10-bit-gradient-test-patterns.html):
+  - 10 bit Gradient Test Patterns
+  - 2160p 10bit HEVC gradient grayscale patterns
+  - Spears 2160p HEVC Rotating 8bit and 10bit Quantization Artifact test pattern
+
+- Videos with 4К@HDR:
+  - http://demo-uhd3d.com/
+  - [Master List of currently available 4k HDR titles, will be updated often](http://www.avsforum.com/forum/465-high-dynamic-range-hdr-wide-color-gamut-wcg/2202713-master-list-currently-available-4k-hdr-titles-will-updated-often.html)
+
 ## Standards
 
 ### HDR
