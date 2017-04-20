@@ -15,4 +15,5 @@ Single-color 4К still images:
 
 ### HDR
 
+* [](http://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.709-6-201506-I!!PDF-E.pdf) / ([all](http://www.itu.int/rec/R-REC-BT.709-6-201506-I) | [рус](http://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.709-6-201506-I!!PDF-R.pdf))
 * [Rec. ITU-R BT.2020-2 (10/2015)](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2020-2-201510-I!!PDF-E.pdf) / ([all](https://www.itu.int/rec/R-REC-BT.2020-2-201510-I) | [рус](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2020-2-201510-I!!PDF-R.pdf))
