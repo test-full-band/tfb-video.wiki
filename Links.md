@@ -15,7 +15,7 @@ Single-color 4К still images:
 
 ### HDR
 
-* [Rec. ITU-R BT.1886 (03/2011)](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1886-0-201103-I!!PDF-E.pdf) (SMPTE ST 2084)
+* [Rec. ITU-R BT.1886 (03/2011)](http://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1886-0-201103-I!!PDF-E.pdf) ([all](http://www.itu.int/rec/R-REC-BT.1886-0-201103-I) | [рус](http://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1886-0-201103-I!!PDF-R.pdf) (SMPTE ST 2084)
   * [A Perceptual EOTF for Extended Dynamic Range Imagery](https://www.smpte.org/sites/default/files/2014-05-06-EOTF-Miller-1-2-handout.pdf)
   * [Perceptual Signal Coding for More Efficient Usage of Bit Codes](https://www.smpte.org/sites/default/files/23-1615-TS7-2-IProc02-Miller.pdf)
   * [Study Group Report High-Dynamic-Range (HDR) Imaging Ecosystem](https://www.smpte.org/sites/default/files/Study%20Group%20On%20High-Dynamic-Range-HDR-Ecosystem.pdf)
