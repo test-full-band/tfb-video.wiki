@@ -12,8 +12,8 @@
 
 
 ### Тесты на FPS (бегунки):
-[FPS_test_UHD_HDR10_23.976](http://www.mehanik99.ru/test/_HDR/_FPS_test_UHD_HDR10_23.976.rar) - без аудио дорожки, два контейнера (MKV и MP4), малый вес.  
-[FPS@BitStream_test_UHD_HDR10_23.976](http://www.mehanik99.ru/test/_HDR/_FPS@BitStream_test_UHD_HDR10_23.976.rar) - 7 аудио дорожек разных форматов(три отдельных трека), контейнер (MKV), весит 1,7 Гб. Подходит для проверки на битстрим.
+:page_facing_up: [FPS_test_UHD_HDR10_23.976](http://www.mehanik99.ru/test/_HDR/_FPS_test_UHD_HDR10_23.976.rar) - без аудио дорожки, два контейнера (MKV и MP4), малый вес.  
+:page_facing_up: [FPS@BitStream_test_UHD_HDR10_23.976](http://www.mehanik99.ru/test/_HDR/_FPS@BitStream_test_UHD_HDR10_23.976.rar) - 7 аудио дорожек разных форматов(три отдельных трека), контейнер (MKV), весит 1,7 Гб. Подходит для проверки на битстрим.
 
 Тут не знаю, надо-ли еще чего описывать, кроме того что есть в комментах архивов:
 
@@ -30,8 +30,8 @@ Audio дорожки отсутствуют
 
 
 ### Тесты на кроп:
-[test_crop_UHD_HDR10_lite](http://www.mehanik99.ru/test/_HDR/_test_crop_UHD_HDR10_lite.rar) - 4,4Мб. 11 роликов, фон - сплошная заливка.
-[test_crop_UHD_HDR10_hard](http://www.mehanik99.ru/test/_HDR/_test_crop_UHD_HDR10_hard.rar) - 38,5Мб. 12 роликов с шахматкой (5 кропов + образец с правильными полями) - по комплекту на 23,976 и 59,94 фпс. Есть иллюстрации кадров и фото экрана.
+:page_facing_up: [test_crop_UHD_HDR10_lite](http://www.mehanik99.ru/test/_HDR/_test_crop_UHD_HDR10_lite.rar) - 4,4Мб. 11 роликов, фон - сплошная заливка.
+:page_facing_up: [test_crop_UHD_HDR10_hard](http://www.mehanik99.ru/test/_HDR/_test_crop_UHD_HDR10_hard.rar) - 38,5Мб. 12 роликов с шахматкой (5 кропов + образец с правильными полями) - по комплекту на 23,976 и 59,94 фпс. Есть иллюстрации кадров и фото экрана.
 описание:
 
 Тут не знаю, надо-ли еще чего описывать, пока не стал распространяться по поводу шахматки (настройка резкости и проверка ББ). Если что, эти пояснения есть [здесь/TODO](http://forum.ixbt.com/topic.cgi?id=0:118130:333#333) и немного [здесь/TODO](http://forum.ixbt.com/topic.cgi?id=0:118130:485#485) (но тема приватная, потому никому кроме нас недоступны).
