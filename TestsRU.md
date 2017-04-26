@@ -30,7 +30,7 @@ Audio дорожки отсутствуют
 
 
 ### Тесты на кроп:
-:page_facing_up: [test_crop_UHD_HDR10_lite](http://www.mehanik99.ru/test/_HDR/_test_crop_UHD_HDR10_lite.rar) - 4,4Мб. 11 роликов, фон - сплошная заливка. 
+:page_facing_up: [test_crop_UHD_HDR10_lite](http://www.mehanik99.ru/test/_HDR/_test_crop_UHD_HDR10_lite.rar) - 4,4Мб. 11 роликов, фон - сплошная заливка.  
 :page_facing_up: [test_crop_UHD_HDR10_hard](http://www.mehanik99.ru/test/_HDR/_test_crop_UHD_HDR10_hard.rar) - 38,5Мб. 12 роликов с шахматкой (5 кропов + образец с правильными полями) - по комплекту на 23,976 и 59,94 фпс. Есть иллюстрации кадров и фото экрана.
 описание:
 
