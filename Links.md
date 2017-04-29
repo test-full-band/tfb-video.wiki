@@ -29,7 +29,8 @@ Single-color 4К still images:
   * [Perceptual Signal Coding for More Efficient Usage of Bit Codes](https://www.smpte.org/sites/default/files/23-1615-TS7-2-IProc02-Miller.pdf)
   * [Study Group Report High-Dynamic-Range (HDR) Imaging Ecosystem](https://www.smpte.org/sites/default/files/Study%20Group%20On%20High-Dynamic-Range-HDR-Ecosystem.pdf)
 * [Rec. ITU-R BT.709-6 (06/2015)](http://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.709-6-201506-I!!PDF-E.pdf) / ([all](http://www.itu.int/rec/R-REC-BT.709-6-201506-I) | [рус](http://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.709-6-201506-I!!PDF-R.pdf))
-* [Rec. ITU-R BT.2020-2 (10/2015)](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2020-2-201510-I!!PDF-E.pdf) / ([all](https://www.itu.int/rec/R-REC-BT.2020-2-201510-I) | [рус](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2020-2-201510-I!!PDF-R.pdf))
+* [Rec. ITU-R BT.2020-2 (10/2015)](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2020-2-201510-I!!PDF-E.pdf) / ([all](https://www.itu.int/rec/R-REC-BT.2020-2-201510-I) | [рус](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2020-2-201510-I!!PDF-R.pdf))  
+Parameter values for ultra-high definition television systems for production and international programme exchange
 * [Rec. ITU-R BT.2100-0 (07/2016)](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2100-0-201607-I!!PDF-E.pdf)  
 Image parameter values for high dynamic range television for use in production and international programme exchange
 * Wikipedia on [HDR video](https://en.wikipedia.org/wiki/High-dynamic-range_video)
