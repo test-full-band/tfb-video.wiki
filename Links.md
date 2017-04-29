@@ -1,3 +1,7 @@
+## Misc
+
+- [HCFR](http://www.avsforum.com/forum/139-display-calibration/1393853-hcfr-open-source-projector-display-calibration-software.html) @ AVSForum
+
 ## Third party 4K tests and demo videos
 
 Single-color 4К still images:
