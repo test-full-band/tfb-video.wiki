@@ -34,4 +34,5 @@ Parameter values for the HDTV standards for production and international program
 Parameter values for ultra-high definition television systems for production and international programme exchange
 * [Rec. ITU-R BT.2100-0 (07/2016)](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2100-0-201607-I!!PDF-E.pdf)  
 Image parameter values for high dynamic range television for use in production and international programme exchange
+* [ICtCp white paper](https://www.dolby.com/us/en/technologies/dolby-vision/ICtCp-white-paper.pdf)
 * Wikipedia on [HDR video](https://en.wikipedia.org/wiki/High-dynamic-range_video)
