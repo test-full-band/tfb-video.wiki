@@ -6,10 +6,7 @@
 
 Single-color 4К still images:
 
-- [10 bit grayscale gradients](http://www.avsforum.com/forum/139-display-calibration/2269338-10-bit-gradient-test-patterns.html):
-  - 10 bit Gradient Test Patterns
-  - 2160p 10bit HEVC gradient grayscale patterns
-  - Spears 2160p HEVC Rotating 8bit and 10bit Quantization Artifact test pattern
+- [10 bit Gradient Test Patterns](http://www.avsforum.com/forum/139-display-calibration/2269338-10-bit-gradient-test-patterns.html) (2160p HEVC gradient grayscale, Spears Rotating Quantization Artifact)
 
 - Videos with 4К@HDR:
   - http://demo-uhd3d.com/
