@@ -35,6 +35,7 @@ Image parameter values for high dynamic range television for use in production a
 * [Non-linear Opto-Electrical Transfer Functions for High Dynamic Range Television](http://downloads.bbc.co.uk/rd/pubs/whp/whp-pdf-files/WHP283.pdf) (Tim Borer, WHP 283, BBC, July 2014)
 * [HDR Demystified](http://files.spectracal.com/Documents/White%20Papers/HDR_Demystified.pdf)
 * [UHD Color for Games](https://developer.nvidia.com/sites/default/files/akamai/gameworks/hdr/UHDColorForGames.pdf)
+* [HDR Explained](https://assets.pro.sony.eu/Web/commons/solutions/pdfs/HDR_Explained.pdf) by Sony
 * [ICtCp white paper](https://www.dolby.com/us/en/technologies/dolby-vision/ICtCp-white-paper.pdf)
 * Wikipedia on [HDR video](https://en.wikipedia.org/wiki/High-dynamic-range_video)
 
