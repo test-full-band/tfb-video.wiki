@@ -36,6 +36,7 @@ Image parameter values for high dynamic range television for use in production a
 * [HDR Demystified](http://files.spectracal.com/Documents/White%20Papers/HDR_Demystified.pdf)
 * [UHD Color for Games](https://developer.nvidia.com/sites/default/files/akamai/gameworks/hdr/UHDColorForGames.pdf)
 * [HDR Explained](https://assets.pro.sony.eu/Web/commons/solutions/pdfs/HDR_Explained.pdf) by Sony
+* [Ultra High Definition Video Formats and Standardisation](http://www.mediaandbroadcast.bt.com/wp-content/uploads/D2936-UHDTV-final.pdf)
 * [ICtCp white paper](https://www.dolby.com/us/en/technologies/dolby-vision/ICtCp-white-paper.pdf)
 * Wikipedia on [HDR video](https://en.wikipedia.org/wiki/High-dynamic-range_video)
 
