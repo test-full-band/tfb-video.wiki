@@ -42,7 +42,7 @@ Image parameter values for high dynamic range television for use in production a
     * [CIE 1931 color space](https://en.wikipedia.org/wiki/CIE_1931_color_space) - CIE RGB, CIE XYZ
   * [Standard illuminant](https://en.wikipedia.org/wiki/Standard_illuminant)
   * [White point](https://en.wikipedia.org/wiki/White_point)
-  * [Luma](https://en.wikipedia.org/wiki/Luma_(video)
+  * [Luma](https://en.wikipedia.org/wiki/Luma_(video))
   * [Chrominance](https://en.wikipedia.org/wiki/Chrominance)
   * [Chroma subsampling](https://en.wikipedia.org/wiki/Chroma_subsampling)
 * [Charles Poynton](http://poynton.com/index.html) - [Video engineering](http://poynton.com/Poynton-video-eng.html)
