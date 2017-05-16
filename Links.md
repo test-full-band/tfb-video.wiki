@@ -32,6 +32,9 @@ Parameter values for the HDTV standards for production and international program
 Parameter values for ultra-high definition television systems for production and international programme exchange
 * [Rec. ITU-R BT.2100-0 (07/2016)](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2100-0-201607-I!!PDF-E.pdf)  
 Image parameter values for high dynamic range television for use in production and international programme exchange
+* [Non-linear Opto-Electrical Transfer Functions for High Dynamic Range Television](http://downloads.bbc.co.uk/rd/pubs/whp/whp-pdf-files/WHP283.pdf) (Tim Borer, WHP 283, BBC, July 2014)
+* [HDR Demystified](http://files.spectracal.com/Documents/White%20Papers/HDR_Demystified.pdf)
+* [UHD Color for Games](https://developer.nvidia.com/sites/default/files/akamai/gameworks/hdr/UHDColorForGames.pdf)
 * [ICtCp white paper](https://www.dolby.com/us/en/technologies/dolby-vision/ICtCp-white-paper.pdf)
 * Wikipedia on [HDR video](https://en.wikipedia.org/wiki/High-dynamic-range_video)
 
