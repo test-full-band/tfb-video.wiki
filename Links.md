@@ -34,3 +34,17 @@ Parameter values for ultra-high definition television systems for production and
 Image parameter values for high dynamic range television for use in production and international programme exchange
 * [ICtCp white paper](https://www.dolby.com/us/en/technologies/dolby-vision/ICtCp-white-paper.pdf)
 * Wikipedia on [HDR video](https://en.wikipedia.org/wiki/High-dynamic-range_video)
+
+### Color and Chromatic Adaptation
+
+* Wikipedia articles
+  * [Color space](https://en.wikipedia.org/wiki/Color_space)
+    * [CIE 1931 color space](https://en.wikipedia.org/wiki/CIE_1931_color_space) - CIE RGB, CIE XYZ
+  * [Standard illuminant](https://en.wikipedia.org/wiki/Standard_illuminant)
+  * [White point](https://en.wikipedia.org/wiki/White_point)
+  * [Luma](https://en.wikipedia.org/wiki/Luma_(video)
+  * [Chrominance](https://en.wikipedia.org/wiki/Chrominance)
+  * [Chroma subsampling](https://en.wikipedia.org/wiki/Chroma_subsampling)
+* [Charles Poynton](http://poynton.com/index.html) - [Video engineering](http://poynton.com/Poynton-video-eng.html)
+  * [Constant Luminance](http://poynton.com/notes/video/Constant_luminance.html)
+* [Spectral Sharpening and the Bradford Transform](http://www2.cmp.uea.ac.uk/Research/compvis/Papers/FinSuss_COL00.pdf) (Graham D. Finlayson, Sabine Süsstrunk)
