@@ -51,6 +51,7 @@ A DTV Profile for Uncompressed High Speed Digital Interfaces (Rev. November 28,
 * [Phase A Guidelines](https://www.ultrahdforum.org/wp-content/uploads/2016/04/Ultra-HD-Forum-Deployment-Guidelines-V1.1-Summer-2016.pdf) (Revision: 1.1; July 15, 2016)
 * [Master Class: Preparing for the HDR launch](https://ultrahdforum.org/wp-content/uploads/2016/09/UltraHDForum_MasterClass_FullDeck_Emerald_MondayV2.pdf) (Oct, 2016)
 * [Ultra HD Breakfast](https://ultrahdforum.org/wp-content/uploads/UHDF_ConnectedTV_2017_V1-V3.pdf) (London May 2017, Connected TV Summit)
+* [White Paper: Dolby Vision and HDR10](http://www.uhd-forum.ch/fileadmin/user_upload/_temp_/Dolby_Vision_and_HDR10.pdf) (September 2016)
 
 ### SMPTE
 
