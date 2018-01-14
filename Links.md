@@ -20,7 +20,7 @@ Single-color 4К still images:
 * [x265](http://x265.readthedocs.io/en/default/index.html) documentation
 * [YUV4MPEG2](https://wiki.multimedia.cx/index.php/YUV4MPEG2) y4m file/stream format
 
-### ITU
+### International Telecommunication Union (ITU)
 
 * [Rec. ITU-R BT.709-6 (06/2015)](http://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.709-6-201506-I!!PDF-E.pdf) / ([all](http://www.itu.int/rec/R-REC-BT.709-6-201506-I))  
 Parameter values for the HDTV standards for production and international programme exchange
@@ -39,7 +39,7 @@ Operational practices in HDR television production
 * [Rec. ITU-T H.Sup15 (01/2017)](https://www.itu.int/rec/T-REC-H.Sup15-201701-I/en)  
 Conversion and coding practices for HDR/ WCG Y'CbCr 4:2:0 video with PQ transfer characteristics
 
-###
+### Consumer Technology Association (CTA)
 
 * [CTA-861-G](https://standards.cta.tech/kwspub/published_docs/CTA-861-G_FINAL_revised_2017.pdf)
 A DTV Profile for Uncompressed High Speed Digital Interfaces (Rev. November 28, 2017)
