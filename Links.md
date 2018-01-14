@@ -69,13 +69,14 @@ Audio Visual Application Format Specifications for BD-ROM Version 3.1; August 20
 * [A Unified Approach to High Dynamic Range for Broadcast and Multiscreen Services](https://www.dolby.com/us/en/technologies/dolby-vision/a-unified-approach-to-high-dynamic-range-for-broadcast-and-multiscreen-services.pdf)
 * [ICtCp white paper](https://www.dolby.com/us/en/technologies/dolby-vision/ICtCp-white-paper.pdf)
 
-### HDR
+### HDR Articles
 
 * [Non-linear Opto-Electrical Transfer Functions for High Dynamic Range Television](http://downloads.bbc.co.uk/rd/pubs/whp/whp-pdf-files/WHP283.pdf) (Tim Borer, WHP 283, BBC, July 2014)
 * [HDR Demystified](http://files.spectracal.com/Documents/White%20Papers/HDR_Demystified.pdf) (Spectracal)
 * [UHD Color for Games](https://developer.nvidia.com/sites/default/files/akamai/gameworks/hdr/UHDColorForGames.pdf) (Nvidia)
 * [HDR Explained](https://assets.pro.sony.eu/Web/commons/solutions/pdfs/HDR_Explained.pdf) by Sony
 * [Ultra High Definition Video Formats and Standardisation](http://www.mediaandbroadcast.bt.com/wp-content/uploads/D2936-UHDTV-final.pdf)
+* [ITP Colour Space and Its Compression Performance for HDR and WCG Video Distribution](http://wwwen.zte.com.cn/endata/magazine/ztecommunications/2016/1/articles/201603/P020160311294995790791.pdf)
 * Wikipedia on [HDR video](https://en.wikipedia.org/wiki/High-dynamic-range_video)
 
 ### Color and Chromatic Adaptation
