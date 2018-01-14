@@ -70,6 +70,7 @@ Audio Visual Application Format Specifications for BD-ROM Version 3.1; August 20
 
 * [A Unified Approach to High Dynamic Range for Broadcast and Multiscreen Services](https://www.dolby.com/us/en/technologies/dolby-vision/a-unified-approach-to-high-dynamic-range-for-broadcast-and-multiscreen-services.pdf)
 * [ICtCp white paper](https://www.dolby.com/us/en/technologies/dolby-vision/ICtCp-white-paper.pdf)
+* [Dolby Vision Profiles and Levels](https://www.dolby.com/us/en/technologies/dolby-vision/dolby-vision-profiles-levels-v1-2-9-170601.pdf)
 
 ### Misc HDR Articles
 
