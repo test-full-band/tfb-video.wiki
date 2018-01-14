@@ -39,24 +39,35 @@ Operational practices in HDR television production
 * [Rec. ITU-T H.Sup15 (01/2017)](https://www.itu.int/rec/T-REC-H.Sup15-201701-I/en)  
 Conversion and coding practices for HDR/ WCG Y'CbCr 4:2:0 video with PQ transfer characteristics
 
+###
+
+* [CTA-861-G](https://standards.cta.tech/kwspub/published_docs/CTA-861-G_FINAL_revised_2017.pdf)
+A DTV Profile for Uncompressed High Speed Digital Interfaces (Rev. November 28, 2017)
+
+### Ultra HD Forum
+
+* [Phase A Guidelines](https://www.ultrahdforum.org/wp-content/uploads/2016/04/Ultra-HD-Forum-Deployment-Guidelines-V1.1-Summer-2016.pdf) (Revision: 1.1; July 15, 2016)
+* [Master Class: Preparing for the HDR launch](https://ultrahdforum.org/wp-content/uploads/2016/09/UltraHDForum_MasterClass_FullDeck_Emerald_MondayV2.pdf) (Oct, 2016)
+* [Ultra HD Breakfast](https://ultrahdforum.org/wp-content/uploads/UHDF_ConnectedTV_2017_V1-V3.pdf) (London May 2017, Connected TV Summit)
+
+### SMPTE
+
+* [A Perceptual EOTF for Extended Dynamic Range Imagery](https://www.smpte.org/sites/default/files/2014-05-06-EOTF-Miller-1-2-handout.pdf)
+* [Perceptual Signal Coding for More Efficient Usage of Bit Codes](https://www.smpte.org/sites/default/files/23-1615-TS7-2-IProc02-Miller.pdf)
+* [Study Group Report High-Dynamic-Range (HDR) Imaging Ecosystem](https://www.smpte.org/sites/default/files/Study%20Group%20On%20High-Dynamic-Range-HDR-Ecosystem.pdf)
+* [HDR Master Class](http://set6.tempsite.ws/eventos/palestras/matthew_goldman_set_expo_2016.pdf) (Matthew Goldman, Ericsson; SET Expo, 2016)
+* [HDR Master Class](https://www.smpte.org/sites/default/files/section-files/HDR_Master_Class_SMPTE_Atlanta.pdf) (Matthew Goldman, Ericsson; SMPTE, Atlanta, 2017)
+* Blu-Ray Disc
+* [White Paper: Blu-ray Disc™ Read-Only Format (Ultra HD Blu-ray™)](http://www.blu-raydisc.com/Assets/Downloadablefile/BD-ROM_Part3_V3.1_WhitePaper_160729_clean.pdf)  
+Audio Visual Application Format Specifications for BD-ROM Version 3.1; August 2016
+
+### Dolby
+
+* [A Unified Approach to High Dynamic Range for Broadcast and Multiscreen Services](https://www.dolby.com/us/en/technologies/dolby-vision/a-unified-approach-to-high-dynamic-range-for-broadcast-and-multiscreen-services.pdf)
+* [ICtCp white paper](https://www.dolby.com/us/en/technologies/dolby-vision/ICtCp-white-paper.pdf)
+
 ### HDR
 
-* Ultra HD Forum
-  * [Phase A Guidelines](https://www.ultrahdforum.org/wp-content/uploads/2016/04/Ultra-HD-Forum-Deployment-Guidelines-V1.1-Summer-2016.pdf) (Revision: 1.1; July 15, 2016)
-  * [Master Class: Preparing for the HDR launch](https://ultrahdforum.org/wp-content/uploads/2016/09/UltraHDForum_MasterClass_FullDeck_Emerald_MondayV2.pdf) (Oct, 2016)
-  * [Ultra HD Breakfast](https://ultrahdforum.org/wp-content/uploads/UHDF_ConnectedTV_2017_V1-V3.pdf) (London May 2017, Connected TV Summit)
-* SMPTE
-  * [A Perceptual EOTF for Extended Dynamic Range Imagery](https://www.smpte.org/sites/default/files/2014-05-06-EOTF-Miller-1-2-handout.pdf)
-  * [Perceptual Signal Coding for More Efficient Usage of Bit Codes](https://www.smpte.org/sites/default/files/23-1615-TS7-2-IProc02-Miller.pdf)
-  * [Study Group Report High-Dynamic-Range (HDR) Imaging Ecosystem](https://www.smpte.org/sites/default/files/Study%20Group%20On%20High-Dynamic-Range-HDR-Ecosystem.pdf)
-  * [HDR Master Class](http://set6.tempsite.ws/eventos/palestras/matthew_goldman_set_expo_2016.pdf) (Matthew Goldman, Ericsson; SET Expo, 2016)
-  * [HDR Master Class](https://www.smpte.org/sites/default/files/section-files/HDR_Master_Class_SMPTE_Atlanta.pdf) (Matthew Goldman, Ericsson; SMPTE, Atlanta, 2017)
-* Blu-Ray Disc
-  * [White Paper: Blu-ray Disc™ Read-Only Format (Ultra HD Blu-ray™)](http://www.blu-raydisc.com/Assets/Downloadablefile/BD-ROM_Part3_V3.1_WhitePaper_160729_clean.pdf)  
-  Audio Visual Application Format Specifications for BD-ROM Version 3.1; August 2016
-* Dolby
-  * [A Unified Approach to High Dynamic Range for Broadcast and Multiscreen Services](https://www.dolby.com/us/en/technologies/dolby-vision/a-unified-approach-to-high-dynamic-range-for-broadcast-and-multiscreen-services.pdf)
-  * [ICtCp white paper](https://www.dolby.com/us/en/technologies/dolby-vision/ICtCp-white-paper.pdf)
 * [Non-linear Opto-Electrical Transfer Functions for High Dynamic Range Television](http://downloads.bbc.co.uk/rd/pubs/whp/whp-pdf-files/WHP283.pdf) (Tim Borer, WHP 283, BBC, July 2014)
 * [HDR Demystified](http://files.spectracal.com/Documents/White%20Papers/HDR_Demystified.pdf) (Spectracal)
 * [UHD Color for Games](https://developer.nvidia.com/sites/default/files/akamai/gameworks/hdr/UHDColorForGames.pdf) (Nvidia)
