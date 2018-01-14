@@ -13,12 +13,14 @@ Single-color 4К still images:
   - http://demo-uhd3d.com/
   - [Master List of currently available 4k HDR titles, will be updated often](http://www.avsforum.com/forum/465-high-dynamic-range-hdr-wide-color-gamut-wcg/2202713-master-list-currently-available-4k-hdr-titles-will-updated-often.html)
 
-## Standards
+## Documentation
 
-### Misc
+### Encoding
 
 * [x265](http://x265.readthedocs.io/en/default/index.html) documentation
 * [YUV4MPEG2](https://wiki.multimedia.cx/index.php/YUV4MPEG2) y4m file/stream format
+
+## Standards
 
 ### International Telecommunication Union (ITU)
 
@@ -69,7 +71,7 @@ Audio Visual Application Format Specifications for BD-ROM Version 3.1; August 20
 * [A Unified Approach to High Dynamic Range for Broadcast and Multiscreen Services](https://www.dolby.com/us/en/technologies/dolby-vision/a-unified-approach-to-high-dynamic-range-for-broadcast-and-multiscreen-services.pdf)
 * [ICtCp white paper](https://www.dolby.com/us/en/technologies/dolby-vision/ICtCp-white-paper.pdf)
 
-### HDR Articles
+### Misc HDR Articles
 
 * [Non-linear Opto-Electrical Transfer Functions for High Dynamic Range Television](http://downloads.bbc.co.uk/rd/pubs/whp/whp-pdf-files/WHP283.pdf) (Tim Borer, WHP 283, BBC, July 2014)
 * [HDR Demystified](http://files.spectracal.com/Documents/White%20Papers/HDR_Demystified.pdf) (Spectracal)
