@@ -31,6 +31,10 @@ Parameter values for ultra-high definition television systems for production and
 Colour conversion from Rec. ITU-R BT.709 to Rec. ITU-R BT.2020
 * [Rec. ITU-R BT.2100-1 (06/2017)](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2100-1-201706-I!!PDF-E.pdf)  
 Image parameter values for high dynamic range television for use in production and international programme exchange
+* [Report ITU-R BT.2390-3 (10/2017)](https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-BT.2390-3-2017-PDF-E.pdf)  
+High dynamic range television for production and international programme exchange
+* [Report ITU-R BT.2408-0 (10/2017)](https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-BT.2408-2017-PDF-E.pdf)  
+Operational practices in HDR television production
 * [Rec. ITU-T H.Sup15 (01/2017)](https://www.itu.int/rec/T-REC-H.Sup15-201701-I/en)  
 Conversion and coding practices for HDR/ WCG Y'CbCr 4:2:0 video with PQ transfer characteristics
 
