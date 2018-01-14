@@ -46,6 +46,9 @@ Conversion and coding practices for HDR/ WCG Y'CbCr 4:2:0 video with PQ transfer
   * [Study Group Report High-Dynamic-Range (HDR) Imaging Ecosystem](https://www.smpte.org/sites/default/files/Study%20Group%20On%20High-Dynamic-Range-HDR-Ecosystem.pdf)
   * [HDR Master Class](http://set6.tempsite.ws/eventos/palestras/matthew_goldman_set_expo_2016.pdf) (Matthew Goldman, Ericsson; SET Expo, 2016)
   * [HDR Master Class](https://www.smpte.org/sites/default/files/section-files/HDR_Master_Class_SMPTE_Atlanta.pdf) (Matthew Goldman, Ericsson; SMPTE, Atlanta, 2017)
+* Blu-Ray Disc
+  * [White Paper: Blu-ray Disc™ Read-Only Format (Ultra HD Blu-ray™)](http://www.blu-raydisc.com/Assets/Downloadablefile/BD-ROM_Part3_V3.1_WhitePaper_160729_clean.pdf)  
+  Audio Visual Application Format Specifications for BD-ROM Version 3.1; August 2016
 * Dolby
   * [A Unified Approach to High Dynamic Range for Broadcast and Multiscreen Services](https://www.dolby.com/us/en/technologies/dolby-vision/a-unified-approach-to-high-dynamic-range-for-broadcast-and-multiscreen-services.pdf)
   * [ICtCp white paper](https://www.dolby.com/us/en/technologies/dolby-vision/ICtCp-white-paper.pdf)
