@@ -20,6 +20,10 @@ Single-color 4К still images:
 * [x265](http://x265.readthedocs.io/en/default/index.html) documentation
 * [YUV4MPEG2](https://wiki.multimedia.cx/index.php/YUV4MPEG2) y4m file/stream format
 
+### Netflix
+
+* [Fast algorithm for HDR video pre-processing](http://www.streamingmedia.com/Downloads/NetflixP32020.pdf)
+
 ## Standards
 
 ### International Telecommunication Union (ITU)
