@@ -65,7 +65,7 @@ A DTV Profile for Uncompressed High Speed Digital Interfaces (Rev. November 28,
 
 ### SMPTE
 
-* [A Perceptual EOTF for Extended Dynamic Range Imagery](https://www.smpte.org/sites/default/files/2014-05-06-EOTF-Miller-1-2-handout.pdf)
+* [A Perceptual EOTF for Extended Dynamic Range Imagery](https://www.smpte.org/sites/default/files/2014-05-06-EOTF-Miller-1-2-handout.pdf) (May, 2014)
 * [Perceptual Signal Coding for More Efficient Usage of Bit Codes](https://www.smpte.org/sites/default/files/23-1615-TS7-2-IProc02-Miller.pdf)
 * [Study Group Report High-Dynamic-Range (HDR) Imaging Ecosystem](https://www.smpte.org/sites/default/files/Study%20Group%20On%20High-Dynamic-Range-HDR-Ecosystem.pdf)
 * [HDR Master Class](http://set6.tempsite.ws/eventos/palestras/matthew_goldman_set_expo_2016.pdf) (Matthew Goldman, Ericsson; SET Expo, 2016)
@@ -73,6 +73,7 @@ A DTV Profile for Uncompressed High Speed Digital Interfaces (Rev. November 28,
 * Blu-Ray Disc
 * [White Paper: Blu-ray Disc™ Read-Only Format (Ultra HD Blu-ray™)](http://www.blu-raydisc.com/Assets/Downloadablefile/BD-ROM_Part3_V3.1_WhitePaper_160729_clean.pdf)  
 Audio Visual Application Format Specifications for BD-ROM Version 3.1; August 2016
+* [SMPTE ST 2094 and Dynamic Metadata](https://www.smpte.org/sites/default/files/2017-01-12-ST-2094-Borg-V2-Handout.pdf) (SMPTE Standards Webcast Series; January, 2017)
 
 ### Dolby (Vision / Parametric Tone Mapping)
 
