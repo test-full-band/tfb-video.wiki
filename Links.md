@@ -24,6 +24,42 @@ Single-color 4К still images:
 
 * [Fast algorithm for HDR video pre-processing](http://www.streamingmedia.com/Downloads/NetflixP32020.pdf)
 
+## Articles
+
+### SMPTE
+
+* [A Perceptual EOTF for Extended Dynamic Range Imagery](https://www.smpte.org/sites/default/files/2014-05-06-EOTF-Miller-1-2-handout.pdf) (May, 2014)
+* [Perceptual Signal Coding for More Efficient Usage of Bit Codes](https://www.smpte.org/sites/default/files/23-1615-TS7-2-IProc02-Miller.pdf)
+* [Study Group Report High-Dynamic-Range (HDR) Imaging Ecosystem](https://www.smpte.org/sites/default/files/Study%20Group%20On%20High-Dynamic-Range-HDR-Ecosystem.pdf)
+* [HDR Master Class](http://set6.tempsite.ws/eventos/palestras/matthew_goldman_set_expo_2016.pdf) (Matthew Goldman, Ericsson; SET Expo, 2016)
+* [HDR Master Class](https://www.smpte.org/sites/default/files/section-files/HDR_Master_Class_SMPTE_Atlanta.pdf) (Matthew Goldman, Ericsson; SMPTE, Atlanta, 2017)
+* [SMPTE ST 2094 and Dynamic Metadata](https://www.smpte.org/sites/default/files/2017-01-12-ST-2094-Borg-V2-Handout.pdf)  
+SMPTE Standards Webcast Series (January, 2017)
+
+### High Dynamic Range
+
+* [Non-linear Opto-Electrical Transfer Functions for High Dynamic Range Television](http://downloads.bbc.co.uk/rd/pubs/whp/whp-pdf-files/WHP283.pdf) (Tim Borer, WHP 283, BBC, July 2014)
+* [HDR Demystified](http://files.spectracal.com/Documents/White%20Papers/HDR_Demystified.pdf) (Spectracal)
+* [UHD Color for Games](https://developer.nvidia.com/sites/default/files/akamai/gameworks/hdr/UHDColorForGames.pdf) (Nvidia)
+* [HDR Explained](https://assets.pro.sony.eu/Web/commons/solutions/pdfs/HDR_Explained.pdf) by Sony
+* [Ultra High Definition Video Formats and Standardisation](http://www.mediaandbroadcast.bt.com/wp-content/uploads/D2936-UHDTV-final.pdf)
+* [ITP Colour Space and Its Compression Performance for HDR and WCG Video Distribution](http://wwwen.zte.com.cn/endata/magazine/ztecommunications/2016/1/articles/201603/P020160311294995790791.pdf)
+* Wikipedia on [HDR video](https://en.wikipedia.org/wiki/High-dynamic-range_video)
+
+### Color and Chromatic Adaptation
+
+* Wikipedia articles
+  * [Color space](https://en.wikipedia.org/wiki/Color_space)
+    * [CIE 1931 color space](https://en.wikipedia.org/wiki/CIE_1931_color_space) - CIE RGB, CIE XYZ
+  * [Standard illuminant](https://en.wikipedia.org/wiki/Standard_illuminant)
+  * [White point](https://en.wikipedia.org/wiki/White_point)
+  * [Luma](https://en.wikipedia.org/wiki/Luma_(video))
+  * [Chrominance](https://en.wikipedia.org/wiki/Chrominance)
+  * [Chroma subsampling](https://en.wikipedia.org/wiki/Chroma_subsampling)
+* [Charles Poynton](http://poynton.com/index.html) - [Video engineering](http://poynton.com/Poynton-video-eng.html)
+  * [Constant Luminance](http://poynton.com/notes/video/Constant_luminance.html)
+* [Spectral Sharpening and the Bradford Transform](http://www2.cmp.uea.ac.uk/Research/compvis/Papers/FinSuss_COL00.pdf) (Graham D. Finlayson, Sabine Süsstrunk)
+
 ## Standards
 
 ### International Telecommunication Union (ITU)
@@ -63,16 +99,6 @@ A DTV Profile for Uncompressed High Speed Digital Interfaces (Rev. November 28,
 * [Ultra HD Breakfast](https://ultrahdforum.org/wp-content/uploads/UHDF_ConnectedTV_2017_V1-V3.pdf) (London May 2017, Connected TV Summit)
 * [White Paper: Dolby Vision and HDR10](http://www.uhd-forum.ch/fileadmin/user_upload/_temp_/Dolby_Vision_and_HDR10.pdf) (September 2016)
 
-### SMPTE
-
-* [A Perceptual EOTF for Extended Dynamic Range Imagery](https://www.smpte.org/sites/default/files/2014-05-06-EOTF-Miller-1-2-handout.pdf) (May, 2014)
-* [Perceptual Signal Coding for More Efficient Usage of Bit Codes](https://www.smpte.org/sites/default/files/23-1615-TS7-2-IProc02-Miller.pdf)
-* [Study Group Report High-Dynamic-Range (HDR) Imaging Ecosystem](https://www.smpte.org/sites/default/files/Study%20Group%20On%20High-Dynamic-Range-HDR-Ecosystem.pdf)
-* [HDR Master Class](http://set6.tempsite.ws/eventos/palestras/matthew_goldman_set_expo_2016.pdf) (Matthew Goldman, Ericsson; SET Expo, 2016)
-* [HDR Master Class](https://www.smpte.org/sites/default/files/section-files/HDR_Master_Class_SMPTE_Atlanta.pdf) (Matthew Goldman, Ericsson; SMPTE, Atlanta, 2017)
-* [SMPTE ST 2094 and Dynamic Metadata](https://www.smpte.org/sites/default/files/2017-01-12-ST-2094-Borg-V2-Handout.pdf)  
-SMPTE Standards Webcast Series (January, 2017)
-
 ### Blu-Ray Disc
 
 * [White Paper: Blu-ray Disc™ Read-Only Format (Ultra HD Blu-ray™)](http://www.blu-raydisc.com/Assets/Downloadablefile/BD-ROM_Part3_V3.1_WhitePaper_160729_clean.pdf)  
@@ -93,27 +119,3 @@ Audio Visual Application Format Specifications for BD-ROM Version 3.1 (August 20
 ### Samsung (HDR+ / Scene-based Color Volume Mapping)
 
 * [SEI message for ST 2094-40](https://www.sra.samsung.com/assets/User-data-registered-itu-t-t35-SEI-message-for-ST-2094-40-v1.1.pdf) (Version: 1.0; 2016.10.09)
-
-### Misc HDR Articles
-
-* [Non-linear Opto-Electrical Transfer Functions for High Dynamic Range Television](http://downloads.bbc.co.uk/rd/pubs/whp/whp-pdf-files/WHP283.pdf) (Tim Borer, WHP 283, BBC, July 2014)
-* [HDR Demystified](http://files.spectracal.com/Documents/White%20Papers/HDR_Demystified.pdf) (Spectracal)
-* [UHD Color for Games](https://developer.nvidia.com/sites/default/files/akamai/gameworks/hdr/UHDColorForGames.pdf) (Nvidia)
-* [HDR Explained](https://assets.pro.sony.eu/Web/commons/solutions/pdfs/HDR_Explained.pdf) by Sony
-* [Ultra High Definition Video Formats and Standardisation](http://www.mediaandbroadcast.bt.com/wp-content/uploads/D2936-UHDTV-final.pdf)
-* [ITP Colour Space and Its Compression Performance for HDR and WCG Video Distribution](http://wwwen.zte.com.cn/endata/magazine/ztecommunications/2016/1/articles/201603/P020160311294995790791.pdf)
-* Wikipedia on [HDR video](https://en.wikipedia.org/wiki/High-dynamic-range_video)
-
-### Color and Chromatic Adaptation
-
-* Wikipedia articles
-  * [Color space](https://en.wikipedia.org/wiki/Color_space)
-    * [CIE 1931 color space](https://en.wikipedia.org/wiki/CIE_1931_color_space) - CIE RGB, CIE XYZ
-  * [Standard illuminant](https://en.wikipedia.org/wiki/Standard_illuminant)
-  * [White point](https://en.wikipedia.org/wiki/White_point)
-  * [Luma](https://en.wikipedia.org/wiki/Luma_(video))
-  * [Chrominance](https://en.wikipedia.org/wiki/Chrominance)
-  * [Chroma subsampling](https://en.wikipedia.org/wiki/Chroma_subsampling)
-* [Charles Poynton](http://poynton.com/index.html) - [Video engineering](http://poynton.com/Poynton-video-eng.html)
-  * [Constant Luminance](http://poynton.com/notes/video/Constant_luminance.html)
-* [Spectral Sharpening and the Bradford Transform](http://www2.cmp.uea.ac.uk/Research/compvis/Papers/FinSuss_COL00.pdf) (Graham D. Finlayson, Sabine Süsstrunk)
