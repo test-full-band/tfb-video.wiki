@@ -79,7 +79,8 @@ Audio Visual Application Format Specifications for BD-ROM Version 3.1; August 20
 * [A Unified Approach to High Dynamic Range for Broadcast and Multiscreen Services](https://www.dolby.com/us/en/technologies/dolby-vision/a-unified-approach-to-high-dynamic-range-for-broadcast-and-multiscreen-services.pdf)
 * [ICtCp white paper](https://www.dolby.com/us/en/technologies/dolby-vision/ICtCp-white-paper.pdf)
 * [Subsampling in ICtCp vs YCbCr](https://www.dolby.com/us/en/technologies/dolby-vision/ictcp_vs_ycbcr-subsampling.pdf)
-* [Dolby Vision Profiles and Levels](https://www.dolby.com/us/en/technologies/dolby-vision/dolby-vision-profiles-levels-v1-2-9-170601.pdf)
+* [Dolby Vision Profiles and Levels](https://www.dolby.com/us/en/technologies/dolby-vision/dolby-vision-profiles-levels-v1-2-9-170601.pdf) (V1.2.9; June 1, 2017)
+* [Dolby Vision streams within the ISO base media file format](https://www.dolby.com/us/en/technologies/dolby-vision/dolby-vision-bitstreams-within-the-iso-base-media-file-format.pdf) (March 25, 2016)
 
 ### Philips (Parameter-based Color Volume Reconstruction)
 
