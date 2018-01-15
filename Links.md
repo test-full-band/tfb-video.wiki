@@ -73,7 +73,8 @@ A DTV Profile for Uncompressed High Speed Digital Interfaces (Rev. November 28,
 * Blu-Ray Disc
 * [White Paper: Blu-ray Disc™ Read-Only Format (Ultra HD Blu-ray™)](http://www.blu-raydisc.com/Assets/Downloadablefile/BD-ROM_Part3_V3.1_WhitePaper_160729_clean.pdf)  
 Audio Visual Application Format Specifications for BD-ROM Version 3.1; August 2016
-* [SMPTE ST 2094 and Dynamic Metadata](https://www.smpte.org/sites/default/files/2017-01-12-ST-2094-Borg-V2-Handout.pdf) (SMPTE Standards Webcast Series; January, 2017)
+* [SMPTE ST 2094 and Dynamic Metadata](https://www.smpte.org/sites/default/files/2017-01-12-ST-2094-Borg-V2-Handout.pdf)  
+SMPTE Standards Webcast Series; January, 2017
 
 ### Dolby (Vision / Parametric Tone Mapping)
 
