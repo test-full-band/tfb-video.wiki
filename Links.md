@@ -66,12 +66,20 @@ A DTV Profile for Uncompressed High Speed Digital Interfaces (Rev. November 28,
 * [White Paper: Blu-ray Disc™ Read-Only Format (Ultra HD Blu-ray™)](http://www.blu-raydisc.com/Assets/Downloadablefile/BD-ROM_Part3_V3.1_WhitePaper_160729_clean.pdf)  
 Audio Visual Application Format Specifications for BD-ROM Version 3.1; August 2016
 
-### Dolby
+### Dolby (Vision / Parametric Tone Mapping)
 
 * [A Unified Approach to High Dynamic Range for Broadcast and Multiscreen Services](https://www.dolby.com/us/en/technologies/dolby-vision/a-unified-approach-to-high-dynamic-range-for-broadcast-and-multiscreen-services.pdf)
 * [ICtCp white paper](https://www.dolby.com/us/en/technologies/dolby-vision/ICtCp-white-paper.pdf)
 * [Subsampling in ICtCp vs YCbCr](https://www.dolby.com/us/en/technologies/dolby-vision/ictcp_vs_ycbcr-subsampling.pdf)
 * [Dolby Vision Profiles and Levels](https://www.dolby.com/us/en/technologies/dolby-vision/dolby-vision-profiles-levels-v1-2-9-170601.pdf)
+
+### Philips (Parameter-based Color Volume Reconstruction)
+
+* [Philips HDR technology White paper](http://www.ip.philips.com/data/downloadables/1/9/7/9/philips_hdr_white_paper.pdf)
+
+### Samsung (HDR+ / Scene-based Color Volume Mapping)
+
+...
 
 ### Misc HDR Articles
 
