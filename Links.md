@@ -64,6 +64,8 @@ SMPTE Standards Webcast Series (January, 2017)
 
 ### International Telecommunication Union (ITU)
 
+* [Rec. ITU-R BT.601-7 (03/2011)](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.601-7-201103-I!!PDF-E.pdf) / ([all](https://www.itu.int/rec/R-REC-BT.601-7-201103-I/en))  
+Studio encoding parameters of digital television for standard 4:3 and wide-screen 16:9 aspect ratios
 * [Rec. ITU-R BT.709-6 (06/2015)](http://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.709-6-201506-I!!PDF-E.pdf) / ([all](http://www.itu.int/rec/R-REC-BT.709-6-201506-I))  
 Parameter values for the HDTV standards for production and international programme exchange
 * [Rec. ITU-R BT.1886 (03/2011)](http://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1886-0-201103-I!!PDF-E.pdf) ([all](http://www.itu.int/rec/R-REC-BT.1886-0-201103-I))  
