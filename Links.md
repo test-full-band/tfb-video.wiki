@@ -97,6 +97,17 @@ Conversion and coding practices for HDR/ WCG Y'CbCr 4:2:0 video with PQ transfer
 * [CTA-861-G](https://standards.cta.tech/kwspub/published_docs/CTA-861-G_FINAL_revised_2017.pdf)
 A DTV Profile for Uncompressed High Speed Digital Interfaces (Rev. November 28, 2017)
 
+### European Broadcasting Union (EBU/ETSI)
+
+* [ETSI GS CCM 001 V1.1.1 (2017-02)](http://www.etsi.org/deliver/etsi_gs/CCM/001_099/001/01.01.01_60/gs_ccm001v010101p.pdf)  
+Compound Content Management Specification
+* [ETSI TS 103 433-1 V1.2.1 (2017-08)](http://www.etsi.org/deliver/etsi_ts/103400_103499/10343301/01.02.01_60/ts_10343301v010201p.pdf)  
+High-Performance Single Layer High Dynamic Range (HDR) System for use in Consumer Electronics devices;
+Part 1: Directly Standard Dynamic Range (SDR) Compatible HDR System (SL-HDR1)
+* [ETSI TS 103 433-2 V1.1.1 (2018-01)](http://www.etsi.org/deliver/etsi_ts/103400_103499/10343302/01.01.01_60/ts_10343302v010101p.pdf)  
+High-Performance Single Layer High Dynamic Range (HDR) System for use in Consumer Electronics devices;
+Part 2: Enhancements for Perceptual Quantization (PQ) transfer function based High Dynamic Range (HDR) Systems (SL-HDR2)
+
 ### Ultra HD Forum
 
 * [Phase A Guidelines](https://www.ultrahdforum.org/wp-content/uploads/2016/04/Ultra-HD-Forum-Deployment-Guidelines-V1.1-Summer-2016.pdf) (Revision: 1.1; July 15, 2016)
