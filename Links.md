@@ -145,4 +145,13 @@ Audio Visual Application Format Specifications for BD-ROM Version 3.1 (August 20
 
 ### Motion Picture Laboratories, Inc.
 
-[TR-META-CM 2.2 (2014-10-02)](http://www.movielabs.com/md/md/v2.2/Common_Metadata_v2.2.pdf) Common Metadata ‘md’ namespace
+* [TR-META-CM 2.6](http://www.movielabs.com/md/md/v2.6/Common_Metadata_v2.6.pdf) (2017-12-11)  
+Common Metadata ‘md’ namespace
+* [TR-META-RS 1.1](http://www.movielabs.com/md/ratings/doc/v1.1/Common_Ratings_v1.1.pdf) (2014-04-09)  
+Common Metadata Ratings Schema Definition
+* [TR-META-MMM v1.7](http://www.movielabs.com/md/manifest/v1.7/Manifest_v1.7.pdf) (2017-12-11)  
+Common Media Manifest Metadata
+* [TR-META-MMC v1.0](http://www.movielabs.com/md/mmc/v1.0/Manifest_Core_v1.0.pdf) (2014-01-04)  
+Media Manifest Delivery Core
+* [TR-META-MEC v2.6](http://www.movielabs.com/md/mec/v2.6/Media_Ent_Core_Metadata_v2.6.pdf) (2017-12-11)  
+Media Entertainment Core Metadata ‘mdmec’ namespace
