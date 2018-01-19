@@ -38,7 +38,10 @@ SMPTE Standards Webcast Series (January, 2017)
 
 ### High Dynamic Range
 
-* [Non-linear Opto-Electrical Transfer Functions for High Dynamic Range Television](http://downloads.bbc.co.uk/rd/pubs/whp/whp-pdf-files/WHP283.pdf) (Tim Borer, WHP 283, BBC, July 2014)
+* [Non-linear Opto-Electrical Transfer Functions for High Dynamic Range Television](http://downloads.bbc.co.uk/rd/pubs/whp/whp-pdf-files/WHP283.pdf)  
+(Tim Borer, WHP 283, BBC, July 2014)
+* [What is HDR?](http://www.ste-ca.org/images/STE_Presentation_Apil_2016.pdf) (And why should I care?)  
+(Mark Turner, Technicolor, April 2016)
 * [HDR Demystified](http://files.spectracal.com/Documents/White%20Papers/HDR_Demystified.pdf) (Spectracal)
 * [UHD Color for Games](https://developer.nvidia.com/sites/default/files/akamai/gameworks/hdr/UHDColorForGames.pdf) (Nvidia)
 * [HDR Explained](https://assets.pro.sony.eu/Web/commons/solutions/pdfs/HDR_Explained.pdf) by Sony
