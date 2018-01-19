@@ -97,7 +97,7 @@ Conversion and coding practices for HDR/ WCG Y'CbCr 4:2:0 video with PQ transfer
 * [CTA-861-G](https://standards.cta.tech/kwspub/published_docs/CTA-861-G_FINAL_revised_2017.pdf)
 A DTV Profile for Uncompressed High Speed Digital Interfaces (Rev. November 28, 2017)
 
-### European Broadcasting Union (EBU/ETSI)
+### European Telecommunications Standards Institute (ETSI)
 
 * [ETSI GS CCM 001 V1.1.1 (2017-02)](http://www.etsi.org/deliver/etsi_gs/CCM/001_099/001/01.01.01_60/gs_ccm001v010101p.pdf)  
 Compound Content Management Specification
