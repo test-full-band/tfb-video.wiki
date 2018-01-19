@@ -43,7 +43,9 @@ SMPTE Standards Webcast Series (January, 2017)
 * [What is HDR?](http://www.ste-ca.org/images/STE_Presentation_Apil_2016.pdf) (And why should I care?)  
 (Mark Turner, Technicolor, April 2016)
 * [HDR Demystified](http://files.spectracal.com/Documents/White%20Papers/HDR_Demystified.pdf) (Spectracal)
-* [UHD Color for Games](https://developer.nvidia.com/sites/default/files/akamai/gameworks/hdr/UHDColorForGames.pdf) (Nvidia)
+* Nvidia
+  * [UHD Color for Games](https://developer.nvidia.com/sites/default/files/akamai/gameworks/hdr/UHDColorForGames.pdf)
+  * [HDR PROGRAMMING](http://on-demand.gputechconf.com/siggraph/2016/presentation/sig1611-thomas-true-high-dynamic-range-rendering-displays.pdf) (Thomas J. True, July 25, 2016)
 * [HDR Explained](https://assets.pro.sony.eu/Web/commons/solutions/pdfs/HDR_Explained.pdf) by Sony
 * [Ultra High Definition Video Formats and Standardisation](http://www.mediaandbroadcast.bt.com/wp-content/uploads/D2936-UHDTV-final.pdf)
 * [ITP Colour Space and Its Compression Performance for HDR and WCG Video Distribution](http://wwwen.zte.com.cn/endata/magazine/ztecommunications/2016/1/articles/201603/P020160311294995790791.pdf)
