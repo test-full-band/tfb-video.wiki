@@ -89,6 +89,10 @@ Specification of colour bar test pattern for high dynamic range television syste
 High dynamic range television for production and international programme exchange
 * [Report ITU-R BT.2408-0 (10/2017)](https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-BT.2408-2017-PDF-E.pdf)  
 Operational practices in HDR television production
+* [Rec. ITU-T H.264 (04/17)](https://www.itu.int/rec/T-REC-H.264-201704-I/en)  
+Advanced video coding for generic audiovisual services
+* [Rec. ITU-T H.265 (12/16)](https://www.itu.int/rec/T-REC-H.265-201612-I/en)  
+High efficiency video coding
 * [Rec. ITU-T H.Sup15 (01/2017)](https://www.itu.int/rec/T-REC-H.Sup15-201701-I/en)  
 Conversion and coding practices for HDR/ WCG Y'CbCr 4:2:0 video with PQ transfer characteristics
 
