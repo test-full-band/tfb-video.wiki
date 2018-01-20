@@ -65,6 +65,9 @@ SMPTE Standards Webcast Series (January, 2017)
   * [Chroma subsampling](https://en.wikipedia.org/wiki/Chroma_subsampling)
 * [Charles Poynton](http://poynton.com/index.html) - [Video engineering](http://poynton.com/Poynton-video-eng.html)
   * [Constant Luminance](http://poynton.com/notes/video/Constant_luminance.html)
+* Glenn Chan Home Reel Articles
+  * [Towards Better Chroma Subsampling](http://www.glennchan.info/articles/technical/chroma/chroma1.htm)
+  * [Linear Light Rescaling](http://www.glennchan.info/articles/technical/resampling/linearLight.htm)
 * [Spectral Sharpening and the Bradford Transform](http://www2.cmp.uea.ac.uk/Research/compvis/Papers/FinSuss_COL00.pdf) (Graham D. Finlayson, Sabine Süsstrunk)
 
 ## Standards
