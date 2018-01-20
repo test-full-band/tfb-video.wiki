@@ -35,6 +35,8 @@ Single-color 4К still images:
 * [HDR Master Class](https://www.smpte.org/sites/default/files/section-files/HDR_Master_Class_SMPTE_Atlanta.pdf) (Matthew Goldman, Ericsson; SMPTE, Atlanta, 2017)
 * [SMPTE ST 2094 and Dynamic Metadata](https://www.smpte.org/sites/default/files/2017-01-12-ST-2094-Borg-V2-Handout.pdf)  
 SMPTE Standards Webcast Series (January, 2017)
+* [Monitoring for High Dynamic Range and Wide Colour](https://www.smpte.org/sites/default/files/users/user27446/SMPTE%20Montreal%202017-03-21%20-%20HDR%20waveform%20monitoring%20-%20Gord%20Langdon%20Tektronix%20.compressed.pdf)  
+(Gord Langdon, Tektronix, March 2017)
 
 ### High Dynamic Range
 
