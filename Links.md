@@ -64,6 +64,7 @@ SMPTE Standards Webcast Series (January, 2017)
   * [Chrominance](https://en.wikipedia.org/wiki/Chrominance)
   * [Chroma subsampling](https://en.wikipedia.org/wiki/Chroma_subsampling)
 * [Charles Poynton](http://poynton.com/index.html) - [Video engineering](http://poynton.com/Poynton-video-eng.html)
+  * [YUV and luminance considered harmful](http://poynton.ca/PDFs/YUV_and_luminance_harmful.pdf) (2008-01-24)
   * [Constant Luminance](http://poynton.com/notes/video/Constant_luminance.html)
 * Glenn Chan Home Reel Articles
   * [Towards Better Chroma Subsampling](http://www.glennchan.info/articles/technical/chroma/chroma1.htm)
