@@ -141,7 +141,7 @@ Audio Visual Application Format Specifications for BD-ROM Version 3.1 (August 20
 * [ICtCp white paper](https://www.dolby.com/us/en/technologies/dolby-vision/ICtCp-white-paper.pdf)
 * [Subsampling in ICtCp vs YCbCr](https://www.dolby.com/us/en/technologies/dolby-vision/ictcp_vs_ycbcr-subsampling.pdf)
 * [Dolby Vision Profiles and Levels](https://www.dolby.com/us/en/technologies/dolby-vision/dolby-vision-profiles-levels-v1-2-9-170601.pdf) (V1.2.9; June 1, 2017)
-* [Dolby Vision Profiles and Levels](https://www.dolby.com/us/en/technologies/dolby-vision/dolby-vision-profiles-levels-v1-2-92-171021.pdf) (V1.2.92; June 1, 2017)
+* [Dolby Vision Profiles and Levels](https://www.dolby.com/us/en/technologies/dolby-vision/dolby-vision-profiles-levels-v1-2-92-171021.pdf) (V1.2.92; October 21, 2017)
 * [Dolby Vision streams within the ISO base media file format](https://www.dolby.com/us/en/technologies/dolby-vision/dolby-vision-bitstreams-within-the-iso-base-media-file-format.pdf) (March 25, 2016)
 * [Dolby Vision bitstreams within the MPEG‑2 transport stream format v1.1](https://www.dolby.com/us/en/technologies/dolby-vision/dolby-vision-bitstreams-within-the-mpeg-2-transport-stream-format-v1.1.pdf) (March 25, 2016)
 
