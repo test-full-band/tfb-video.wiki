@@ -89,7 +89,7 @@ Parameter values for ultra-high definition television systems for production and
 A reference viewing environment for evaluation of HDTV program material or completed programmes
 * [Rec. ITU-R BT.2077-2 (06/2017)](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2077-2-201706-I!!PDF-E.pdf)  
 Real-time serial digital interfaces for UHDTV signals
-* [Rec. ITU-R BT.2087-0 (10/2015)](http://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2087-0-201510-I!!PDF-E.pdf)  
+* [Rec. ITU-R BT.2087 (10/2015)](http://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2087-0-201510-I!!PDF-E.pdf)  
 Colour conversion from Rec. ITU-R BT.709 to Rec. ITU-R BT.2020
 * [Rec. ITU-R BT.2100-1 (06/2017)](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2100-1-201706-I!!PDF-E.pdf)  
 Image parameter values for high dynamic range television for use in production and international programme exchange
@@ -97,7 +97,7 @@ Image parameter values for high dynamic range television for use in production a
 Specification of colour bar test pattern for high dynamic range television systems
 * [Report ITU-R BT.2390-3 (10/2017)](https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-BT.2390-3-2017-PDF-E.pdf)  
 High dynamic range television for production and international programme exchange
-* [Report ITU-R BT.2408-0 (10/2017)](https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-BT.2408-2017-PDF-E.pdf)  
+* [Report ITU-R BT.2408 (10/2017)](https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-BT.2408-2017-PDF-E.pdf)  
 Operational practices in HDR television production
 * [Rec. ITU-T H.264 (04/17)](https://www.itu.int/rec/T-REC-H.264-201704-I/en)  
 Advanced video coding for generic audiovisual services
