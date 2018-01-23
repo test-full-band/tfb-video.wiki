@@ -79,6 +79,8 @@ SMPTE Standards Webcast Series (January, 2017)
 Studio encoding parameters of digital television for standard 4:3 and wide-screen 16:9 aspect ratios
 * [Rec. ITU-R BT.709-6 (06/2015)](http://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.709-6-201506-I!!PDF-E.pdf) / ([all](http://www.itu.int/rec/R-REC-BT.709-6-201506-I))  
 Parameter values for the HDTV standards for production and international programme exchange
+* [Rec. ITU-R BT.1729 (04/2005)](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1729-0-200504-I!!PDF-E.pdf)  
+Common 16:9 or 4:3 aspect ratio digital television reference test pattern
 * [Rec. ITU-R BT.1886 (03/2011)](http://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1886-0-201103-I!!PDF-E.pdf) ([all](http://www.itu.int/rec/R-REC-BT.1886-0-201103-I))  
 Reference electro-optical transfer function for flat panel displays used in HDTV studio production
 * [Rec. ITU-R BT.2020-2 (10/2015)](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2020-2-201510-I!!PDF-E.pdf) / ([all](https://www.itu.int/rec/R-REC-BT.2020-2-201510-I))  
