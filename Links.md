@@ -75,15 +75,15 @@ SMPTE Standards Webcast Series (January, 2017)
 
 ### International Telecommunication Union (ITU)
 
-* [Rec. ITU-R BT.601-7 (03/2011)](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.601-7-201103-I!!PDF-E.pdf) / ([all](https://www.itu.int/rec/R-REC-BT.601-7-201103-I/en))  
+* [Rec. ITU-R BT.601-7 (03/2011)](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.601-7-201103-I!!PDF-E.pdf)  
 Studio encoding parameters of digital television for standard 4:3 and wide-screen 16:9 aspect ratios
-* [Rec. ITU-R BT.709-6 (06/2015)](http://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.709-6-201506-I!!PDF-E.pdf) / ([all](http://www.itu.int/rec/R-REC-BT.709-6-201506-I))  
+* [Rec. ITU-R BT.709-6 (06/2015)](http://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.709-6-201506-I!!PDF-E.pdf)  
 Parameter values for the HDTV standards for production and international programme exchange
 * [Rec. ITU-R BT.1729 (04/2005)](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1729-0-200504-I!!PDF-E.pdf)  
 Common 16:9 or 4:3 aspect ratio digital television reference test pattern
-* [Rec. ITU-R BT.1886 (03/2011)](http://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1886-0-201103-I!!PDF-E.pdf) ([all](http://www.itu.int/rec/R-REC-BT.1886-0-201103-I))  
+* [Rec. ITU-R BT.1886 (03/2011)](http://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1886-0-201103-I!!PDF-E.pdf)  
 Reference electro-optical transfer function for flat panel displays used in HDTV studio production
-* [Rec. ITU-R BT.2020-2 (10/2015)](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2020-2-201510-I!!PDF-E.pdf) / ([all](https://www.itu.int/rec/R-REC-BT.2020-2-201510-I))  
+* [Rec. ITU-R BT.2020-2 (10/2015)](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2020-2-201510-I!!PDF-E.pdf)  
 Parameter values for ultra-high definition television systems for production and international programme exchange
 * [Rec. ITU-R BT.2035 (07/2013)](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2035-0-201307-I!!PDF-E.pdf)  
 A reference viewing environment for evaluation of HDTV program material or completed programmes
@@ -93,7 +93,7 @@ Real-time serial digital interfaces for UHDTV signals
 Colour conversion from Rec. ITU-R BT.709 to Rec. ITU-R BT.2020
 * [Rec. ITU-R BT.2100-1 (06/2017)](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2100-1-201706-I!!PDF-E.pdf)  
 Image parameter values for high dynamic range television for use in production and international programme exchange
-* [Rec. ITU-R BT.2111-0 (12/2017)](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2035-0-201307-I!!PDF-E.pdf)  
+* [Rec. ITU-R BT.2111 (12/2017)](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2111-0-201712-I!!PDF-E.pdf)  
 Specification of colour bar test pattern for high dynamic range television systems
 * [Report ITU-R BT.2390-3 (10/2017)](https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-BT.2390-3-2017-PDF-E.pdf)  
 High dynamic range television for production and international programme exchange
