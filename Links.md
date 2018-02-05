@@ -70,6 +70,8 @@ SMPTE Standards Webcast Series (January, 2017)
   * [Towards Better Chroma Subsampling](http://www.glennchan.info/articles/technical/chroma/chroma1.htm)
   * [Linear Light Rescaling](http://www.glennchan.info/articles/technical/resampling/linearLight.htm)
 * [Spectral Sharpening and the Bradford Transform](http://www2.cmp.uea.ac.uk/Research/compvis/Papers/FinSuss_COL00.pdf) (Graham D. Finlayson, Sabine Süsstrunk)
+* [ISF Level II](https://imagingscience.com/wp-content/uploads/2017/06/ISF-Level-II-2017-33.3.pdf)
+(Imaging Science Foundation, 2017)
 
 ## Standards
 
