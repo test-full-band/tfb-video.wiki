@@ -143,6 +143,7 @@ Audio Visual Application Format Specifications for BD-ROM Version 3.1 (August 20
 
 ### Dolby (Vision / Parametric Tone Mapping)
 
+* [An Introduction to Dolby Vision™](https://www.dolby.com/us/en/technologies/dolby-vision/an-introduction-to-dolby-vision.pdf)
 * [A Unified Approach to High Dynamic Range for Broadcast and Multiscreen Services](https://www.dolby.com/us/en/technologies/dolby-vision/a-unified-approach-to-high-dynamic-range-for-broadcast-and-multiscreen-services.pdf)
 * [ICtCp white paper](https://www.dolby.com/us/en/technologies/dolby-vision/ICtCp-white-paper.pdf)
 * [Subsampling in ICtCp vs YCbCr](https://www.dolby.com/us/en/technologies/dolby-vision/ictcp_vs_ycbcr-subsampling.pdf)
