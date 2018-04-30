@@ -113,7 +113,8 @@ Conversion and coding practices for HDR/ WCG Y'CbCr 4:2:0 video with PQ transfer
 ### Advanced Television Systems Committee (ATSC)
 
 * [A/341 Amendment: 2094-10](https://www.atsc.org/wp-content/uploads/2017/05/S34-262r5-A341-Amendment-2094-10.pdf) (November 30, 2017)
-* [ATSC Standard: Video – HEVC With Amendments No. 1 and No. 2](https://www.atsc.org/wp-content/uploads/2017/05/A341-2018-Video-HEVC-1.pdf) (Doc. A/341:2018 January 24, 2018)
+* [ATSC Standard: Video – HEVC With Amendments No. 1 and No. 2](https://www.atsc.org/wp-content/uploads/2017/05/A341-2018-Video-HEVC-1.pdf)  
+(Doc. A/341:2018 January 24, 2018)
 
 ### Consumer Technology Association (CTA)
 
@@ -124,6 +125,9 @@ A DTV Profile for Uncompressed High Speed Digital Interfaces (Rev. November 28,
 
 * [ETSI GS CCM 001 V1.1.1 (2017-02)](http://www.etsi.org/deliver/etsi_gs/CCM/001_099/001/01.01.01_60/gs_ccm001v010101p.pdf)  
 Compound Content Management Specification
+* [ETSI TS 103 572 V1.1.1 (2018-03)](http://www.etsi.org/deliver/etsi_ts/103500_103599/103572/01.01.01_60/ts_103572v010101p.pdf)  
+HDR Signalling and Carriage of Dynamic Metadata for Colour Volume Transform;  
+Application #1 for DVB compliant systems
 * High-Performance Single Layer High Dynamic Range (HDR) System for use in Consumer Electronics devices
   * [ETSI TS 103 433-1 V1.2.1 (2017-08)](http://www.etsi.org/deliver/etsi_ts/103400_103499/10343301/01.02.01_60/ts_10343301v010201p.pdf)  
   Part 1: Directly Standard Dynamic Range (SDR) Compatible HDR System (SL-HDR1)
