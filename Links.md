@@ -113,6 +113,7 @@ Conversion and coding practices for HDR/ WCG Y'CbCr 4:2:0 video with PQ transfer
 ### Advanced Television Systems Committee (ATSC)
 
 * [A/341 Amendment: 2094-10](https://www.atsc.org/wp-content/uploads/2017/05/S34-262r5-A341-Amendment-2094-10.pdf) (November 30, 2017)
+* [ATSC Standard: Video – HEVC With Amendments No. 1 and No. 2](https://www.atsc.org/wp-content/uploads/2017/05/A341-2018-Video-HEVC-1.pdf) (Doc. A/341:2018 January 24, 2018)
 
 ### Consumer Technology Association (CTA)
 
