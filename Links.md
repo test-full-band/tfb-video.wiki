@@ -148,12 +148,12 @@ Audio Visual Application Format Specifications for BD-ROM Version 3.1 (August 20
 
 ### Dolby (Vision / Parametric Tone Mapping)
 
+* [Dolby Vision for Content Creators - Documents](https://www.dolby.com/us/en/technologies/dolby-vision/dolby-vision-for-creative-professionals.html#5)
 * [An Introduction to Dolby Vision™](https://www.dolby.com/us/en/technologies/dolby-vision/an-introduction-to-dolby-vision.pdf)
 * [A Unified Approach to High Dynamic Range for Broadcast and Multiscreen Services](https://www.dolby.com/us/en/technologies/dolby-vision/a-unified-approach-to-high-dynamic-range-for-broadcast-and-multiscreen-services.pdf)
 * [ICtCp white paper](https://www.dolby.com/us/en/technologies/dolby-vision/ICtCp-white-paper.pdf)
 * [Subsampling in ICtCp vs YCbCr](https://www.dolby.com/us/en/technologies/dolby-vision/ictcp_vs_ycbcr-subsampling.pdf)
-* [Dolby Vision Profiles and Levels](https://www.dolby.com/us/en/technologies/dolby-vision/dolby-vision-profiles-levels-v1-2-9-170601.pdf) (V1.2.9; June 1, 2017)
-* [Dolby Vision Profiles and Levels](https://www.dolby.com/us/en/technologies/dolby-vision/dolby-vision-profiles-levels-v1-2-92-171021.pdf) (V1.2.92; October 21, 2017)
+* [Dolby Vision Profiles and Levels](https://www.dolby.com/us/en/technologies/dolby-vision/dolby-vision-profiles-levels-v1-2-93-180420.pdf) (V1.2.93; April 20, 2018)
 * [Dolby Vision streams within the HTTP Live Streaming format v1.1](https://www.dolby.com/us/en/technologies/dolby-vision/dolby-vision-streams-within-the-http-live-streaming-format-v1.1.pdf) (March 25, 2016)
 * [Dolby Vision streams within the ISO base media file format](https://www.dolby.com/us/en/technologies/dolby-vision/dolby-vision-bitstreams-within-the-iso-base-media-file-format.pdf) (March 25, 2016)
 * [Dolby® Vision Streams Within the ISO Base Media File Format, Version 2.0](https://www.dolby.com/us/en/technologies/dolby-vision/dolby-vision-bitstreams-within-the-iso-base-media-file-format-v2.0.pdf) (December 12, 2017)
