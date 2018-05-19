@@ -134,6 +134,11 @@ Application #1 for DVB compliant systems
   * [ETSI TS 103 433-2 V1.1.1 (2018-01)](http://www.etsi.org/deliver/etsi_ts/103400_103499/10343302/01.01.01_60/ts_10343302v010101p.pdf)  
   Part 2: Enhancements for Perceptual Quantization (PQ) transfer function based High Dynamic Range (HDR) Systems (SL-HDR2)
 
+### DASH Industry Forum (DASH-IF)
+
+* [DASH-IF Interoperability Points](http://dashif.org/wp-content/uploads/2018/04/DASH-IF-IOP-v4.2-clean.pdf) Guidelines for Implementation  
+(Version 4.2; April 09, 2018)
+
 ### Ultra HD Forum
 
 * [Phase A Guidelines](https://www.ultrahdforum.org/wp-content/uploads/2016/04/Ultra-HD-Forum-Deployment-Guidelines-V1.1-Summer-2016.pdf) (Revision: 1.1; July 15, 2016)
