@@ -130,7 +130,7 @@ Compound Content Management Specification
 * [ETSI TS 101 154 V2.3.1 (2017-02)](https://www.etsi.org/deliver/etsi_ts/101100_101199/101154/02.03.01_60/ts_101154v020301p.pdf)  
 Digital Video Broadcasting (DVB); Specification for the use of Video and Audio
 Coding in Broadcasting Applications based on the MPEG-2 Transport Stream 
-* [ETSI TS 103 572 V1.1.1 (2018-03)](http://www.etsi.org/deliver/etsi_ts/103500_103599/103572/01.01.01_60/ts_103572v010101p.pdf)  
+* [ETSI TS 103 572 V1.1.2 (2018-07)](http://www.etsi.org/deliver/etsi_ts/103500_103599/103572/01.01.02_60/ts_103572v010102p.pdf)  
 HDR Signalling and Carriage of Dynamic Metadata for Colour Volume Transform;  
 Application #1 for DVB compliant systems
 * High-Performance Single Layer High Dynamic Range (HDR) System for use in Consumer Electronics devices
