@@ -93,7 +93,7 @@ A reference viewing environment for evaluation of HDTV program material or compl
 Real-time serial digital interfaces for UHDTV signals
 * [Rec. ITU-R BT.2087 (10/2015)](http://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2087-0-201510-I!!PDF-E.pdf)  
 Colour conversion from Rec. ITU-R BT.709 to Rec. ITU-R BT.2020
-* [Rec. ITU-R BT.2100-1 (06/2017)](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2100-1-201706-I!!PDF-E.pdf)  
+* [Rec. ITU-R BT.2100-2 (07/2018)](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2100-2-201807-I!!PDF-E.pdf)  
 Image parameter values for high dynamic range television for use in production and international programme exchange
 * [Rec. ITU-R BT.2111 (12/2017)](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.2111-0-201712-I!!PDF-E.pdf)  
 Specification of colour bar test pattern for high dynamic range television systems
