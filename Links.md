@@ -141,7 +141,7 @@ Application #1 for DVB compliant systems
 
 ### DASH Industry Forum (DASH-IF)
 
-* [DASH-IF Interoperability Points](http://dashif.org/wp-content/uploads/2018/04/DASH-IF-IOP-v4.2-clean.pdf) Guidelines for Implementation  
+* [DASH-IF Interoperability Points](https://dashif.org/docs/DASH-IF-IOP-v4.2-clean.pdf) Guidelines for Implementation  
 (Version 4.2; April 09, 2018)
 
 ### Ultra HD Forum
